@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Puhetoveri - Maria",
+  "description": "Empaattinen ja inhimillinen suomenkielinen tekoäly-puhekaveri Maria, joka auttaa yksinäisyyteen ja kielen harjoitteluun.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
